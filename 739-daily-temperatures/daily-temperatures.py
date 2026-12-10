@@ -11,9 +11,9 @@ class Solution:
 
             while stack and temperatures[i] > temperatures[stack[-1]]:
 
-                index = stack.pop()
+                previous = stack.pop()
 
-                ans[index] = i - index  
+                ans[previous] = i - previous
 
             stack.append(i)
 
